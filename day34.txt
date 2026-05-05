@@ -1,0 +1,21 @@
+    1  cd /usr/src/kodekloudrepos/GIT_FOLDER_NAME
+    2  git switch master
+    3  git merge feature
+    4  cd /opt/GIT_FOLDER_NAME.git
+    5  git config user.email "natasha@gmail.com"
+    6  git config user.name "Natasha"
+    7  cd /usr/src/kodekloudrepos/GIT_FOLDER_NAME
+    8  cp /opt/GIT_FOLDER_NAME.git/hooks/post-update.sample /opt/GIT_FOLDER_NAME.git/hooks/post-update
+    9  vi /opt/GIT_FOLDER_NAME.git/hooks/post-update
+    10 copy & paste the script Ko Thix provided (second one)
+    11 git push
+    12 git fetch -a
+    13 git tag
+
+    If you see the tag name, you are good to go.
+
+   Since the question has:
+   Note: Perform this task using the natasha user, and ensure the repository or existing directory permissions are not altered.
+   We don't have to do sudo user and push the code without changing mode.
+
+   That works for me, Good luck to you guys.
